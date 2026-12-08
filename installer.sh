@@ -81,7 +81,7 @@ sig="$(mktemp /tmp/aurapanel.XXXXXX.sig)"
 trap 'rm -f "$tmp" "$pub" "$sums" "$sig"' EXIT
 cat > "$pub" <<'PUBKEY'
 -----BEGIN PUBLIC KEY-----
-MCowBQYDK2VwAyEARTexoH8qDE3/xksfU/KKOWWlUhYihjsdC4LVHyircDA=
+MCowBQYDK2VwAyEAR49i+eZXg+Yjey7OC9mBvOuOYQeaXKp9cxZva+2NTjw=
 -----END PUBLIC KEY-----
 PUBKEY
 command -v openssl   >/dev/null 2>&1 || die "openssl is required to verify the release signature."
